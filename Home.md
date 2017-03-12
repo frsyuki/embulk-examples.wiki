@@ -1,3 +1,3 @@
 Welcome to the tagdocs-test wiki!
 
-Test
+:label: in:s3
