@@ -1,6 +1,5 @@
----
-tags: input:s3
----
 
 
 this is a test page.
+
+:label: input:s3
